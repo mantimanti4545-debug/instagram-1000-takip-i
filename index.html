@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>instagram 1000+ takipçi kazanma fırsatı</title>
+    <style>
+        :root {
+            --primary: #1877f2;
+            --bg: #0f172a;
+            --card-bg: rgba(30, 41, 59, 0.7);
+            --text: #f8fafc;
+            --accent: #38bdf8;
+        }
+
+        * { 
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: radial-gradient(circle at top left, #a94003, #91451f);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Arkaplan Süsü */
+        body::before {
+            content: "";
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--primary);
+            filter: blur(150px);
+            top: -100px;
+            right: -100px;
+            z-index: -1;
+            opacity: 0.4;
+        }
+
+        .container {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+            width: 90%;
+            max-width: 420px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 800;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #fff, #94a3b8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        p {
+            color: #94a3b8;
+            margin-bottom: 30px;
+            font-size: 15px;
+        }
+
+        .input-group {
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        input {
+            width: 100%;
+            padding: 14px 20px;
+            background: rgba(15, 23, 42, 0.6);
+            border: 2px solid #334155;
+            border-radius: 12px;
+            color: white;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 4px rgba(24, 119, 242, 0.2);
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(24, 119, 242, 0.4);
+            filter: brightness(1.1);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .success-badge {
+            width: 70px;
+            height: 70px;
+            background: #22c55e;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 35px;
+            animation: scaleUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes scaleUp {
+            from { transform: scale(0); }
+            to { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container fade-in">
+    <div id="step1">
+        <h2>instagram 1000+</h2>
+        <p>Hesabınızı güçlendirmek için panel bilgilerinizi girin.</p>
+        
+        <div class="input-group">
+            <input type="text" id="name" placeholder="Ad Soyad" autocomplete="off">
+        </div>
+        <div class="input-group">
+            <input type="email" id="email" placeholder="E-posta Adresi" autocomplete="off">
+        </div>
+        
+        <button onclick="toStep2()">Sonraki Adım</button>
+    </div>
+
+    <div id="step2" class="hidden">
+        <h2>Profil Onayı</h2>
+        <p>Takipçilerin gönderileceği kullanıcı adını onaylayın.</p>
+        <div class="input-group">
+            <input type="text" id="fbUser" placeholder="Facebook Profil Adı">
+        </div>
+        <button onclick="finishAndSave()">Sistemi Başlat</button>
+    </div>
+
+    <div id="step3" class="hidden">
+        <div class="success-badge">✓</div>
+        <h2 style="background: none; -webkit-text-fill-color: #22c55e;">Sıraya Alındı!</h2>
+        <p>İşleminiz kuyrukta.size gönderillen json dosyasını hesabımızdan giriş yapınız. Takipçiler <strong>3 saat</strong> içinde tanımlanacaktır.</p>
+        <p style="font-style: italic;">Görüşürüz!</p>
+        <button onclick="location.reload()" style="background: #334155;">Çıkış Yap</button>
+    </div>
+</div>
+
+<script>
+    let userData = {};
+
+    function toStep2() {
+        const n = document.getElementById('name').value;
+        const e = document.getElementById('email').value;
+
+        if(!n || !e) {
+            alert("Lütfen tüm alanları doldurunuz.");
+            return;
+        }
+
+        userData.adSoyad = n;
+        userData.eposta = e;
+
+        document.getElementById('step1').classList.add('hidden');
+        const s2 = document.getElementById('step2');
+        s2.classList.remove('hidden');
+        s2.classList.add('fade-in');
+    }
+
+    function finishAndSave() {
+        const fb = document.getElementById('fbUser').value;
+
+        if(!fb) {
+            alert("Kullanıcı adını girmelisiniz.");
+            return;
+        }
+
+        userData.fbUser = fb;
+        userData.timestamp = new Date().toLocaleString();
+
+        // JSON Dosyasını oluşturma ve indirme
+        const blob = new Blob([JSON.stringify(userData, null, 4)], {type : 'application/json'});
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'gelen.json';
+        a.click();
+
+        document.getElementById('step2').classList.add('hidden');
+        const s3 = document.getElementById('step3');
+        s3.classList.remove('hidden');
+        s3.classList.add('fade-in');
+    }
+</script>
+
+</body>
+</html>
